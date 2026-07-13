@@ -1,0 +1,9 @@
+.panel{position:absolute;z-index:5;left:8px;right:8px;bottom:142px;background:#fff8dc;border:4px double #a85e73;box-shadow:5px 5px 0 #70434f;animation:pop .18s steps(2)}.head{display:flex;justify-content:space-between;align-items:center;padding:7px 9px;background:#e995a8}.head button{width:32px;height:32px;border:2px solid #75404f;background:#fff3cf;font-size:20px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;padding:8px}.grid button{min-height:82px;padding:6px 2px;border:2px solid #bd7787;background:#fffdf2;color:#62414a;box-shadow:2px 2px 0 #d9a4a8}.grid i{display:block;font-style:normal;font-size:25px;color:#df768c}.grid span,.grid small{display:block}.grid span{font-size:11px;font-weight:bold}.grid small{font-size:9px}.grid button:disabled{filter:grayscale(1);opacity:.45}@keyframes pop{from{transform:scale(.95);opacity:.5}}
+/* Keep the dismiss control comfortably tappable. */
+.head button{width:44px;height:44px}
+.grid img{display:block;width:42px;height:42px;object-fit:contain;margin:0 auto 2px;image-rendering:pixelated;filter:drop-shadow(1px 2px 0 #8b5a4930)}
+/* Match the chat's blue-lavender palette. */
+.panel{background:#f1f6fb;border-color:#7188a2;box-shadow:5px 5px 0 #4f6378}
+.head{background:#aebfd8;color:#334a62}
+.head button{border-color:#536a84;background:#edf4fa;color:#3f566f}
+.grid button{border-color:#8097b0;background:#f8fbff;color:#415870;box-shadow:2px 2px 0 #bcc9d8}

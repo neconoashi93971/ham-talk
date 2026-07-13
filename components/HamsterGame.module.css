@@ -1,0 +1,17 @@
+.loading,.shell{min-height:100dvh;display:grid;place-items:center}.shell{background:repeating-linear-gradient(45deg,#f9dfdf 0 8px,#fff1d0 8px 16px)}.phone{position:relative;width:min(100%,430px);height:100dvh;max-height:900px;display:flex;flex-direction:column;background:#fffaf0;border-inline:3px solid #84515e;overflow:hidden;box-shadow:0 0 30px #734a5555}.room{height:96px;flex:0 0 96px;display:flex;justify-content:space-around;align-items:center;background:linear-gradient(#fff7d7 75%,#d7b98d 75%);border-bottom:3px double #b97983;color:#e68099;font-size:20px}.chat{flex:1;min-height:0;overflow-y:auto;padding:10px 8px 18px;scrollbar-color:#dc91a2 #fff2ce}.row{display:flex;align-items:flex-end;gap:5px;margin:9px 0}.mine{justify-content:flex-end}.bubble{max-width:75%;padding:8px 10px;background:#fff5cf;border:2px solid #a96b79;box-shadow:2px 2px 0 #e3aeb2;font-size:13px;line-height:1.55}.bubble span{display:block}.mine .bubble{background:#f5bdc8;border-color:#925365}.bubble time{display:block;text-align:right;font-size:8px;color:#96747d;margin-top:2px}.system{text-align:center;font-size:10px;color:#835766;margin:10px}.typing{display:flex;gap:4px;padding:12px}.typing i{width:5px;height:5px;background:#b76e80;animation:dot 1s steps(2) infinite}.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}.controls{flex:0 0 auto;background:#f4a6b6;border-top:4px double #7e4b59;padding:7px}.controls form{display:flex;gap:6px}.controls input{min-width:0;flex:1;height:43px;border:3px solid #895263;background:#fffdf1;padding:0 10px;font-size:16px;border-radius:0}.controls form button{width:64px;border:3px solid #754353;background:#fff0b8;font-weight:bold}.controls nav{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:6px}.controls nav button{min-height:53px;border:2px solid #754353;background:#fff7d2;color:#5e3b45;font-size:10px;font-weight:bold;box-shadow:2px 2px 0 #754353}.controls nav b{display:block;font-size:19px;color:#dd738b}@keyframes dot{50%{transform:translateY(-4px)}}@media(min-width:431px){.phone{height:min(860px,96dvh);border:5px double #84515e}.shell{padding:2dvh}}
+/* Touch-target override for compact phones. */
+.controls input{height:46px}
+.controls form button{min-height:46px}
+/* Cool-toned chat palette: keeps the warm pet art as the focal point. */
+.chat{background:linear-gradient(180deg,#f2f7ff 0%,#edf4fb 100%);scrollbar-color:#91a9c5 #e5edf8}
+.bubble{background:#e5f0f7;border-color:#718ca8;box-shadow:2px 2px 0 #b6c9da;color:#34495e}
+.mine .bubble{background:#dcdcf4;border-color:#77749f;box-shadow:2px 2px 0 #b8b7d8;color:#3f3d61}
+.bubble time{color:#6c7e91}
+.system{color:#66788b;background:#e4edf5;border:1px dashed #9cabbc;padding:3px 8px;width:max-content;max-width:88%;margin:10px auto}
+.typing i{background:#748ba5}
+.controls{background:#b9cce2;border-top-color:#617890}
+.controls input{border-color:#607a96;background:#f7fbff;color:#33495f}
+.controls input::placeholder{color:#7b8ea3}
+.controls form button{border-color:#536d89;background:#dfeaf5;color:#324a63}
+.controls nav button{border-color:#5f7690;background:#edf4fa;color:#405a73;box-shadow:2px 2px 0 #5f7690}
+.controls nav b{color:#6b75a8}
